@@ -1,0 +1,32 @@
+{
+	"id": "1874bca6-4281-4cae-b7b6-a14643063a73",
+	"createdAt": "2025-10-06T12:57:54.374Z",
+	"createdBy": "admin",
+	"fields": [
+		{
+			"id": "0c2e83d6-2cf3-4e29-b2d5-36630d45d364",
+			"fieldName": "fname",
+			"fieldType": "text",
+			"isUnique": false,
+			"isNullable": true
+		},
+		{
+			"id": "09ad0109-bd3b-4b99-8e51-087334f75add",
+			"fieldName": "lname",
+			"fieldType": "text",
+			"isUnique": false,
+			"isNullable": true
+		}
+	],
+	"indices": [],
+	"foreignKeys": [],
+	"name": "custom_contats",
+	"description": null,
+	"ver": "25.10.06.1258",
+	"enableAudit": false,
+	"includeDataInPackage": false,
+	"package": "5b71fe41-732c-4503-a015-f5ad9811101e",
+	"generationStrategy": "uuid",
+	"rolesRead": [],
+	"rolesWrite": []
+}
